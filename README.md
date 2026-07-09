@@ -25,6 +25,7 @@ This project uses 100% synthetic data. It does not contain real customer data, b
 ### Decision Card Detail View
 
 ![Decision card detail view](docs/screenshots/decision-cards-detail.png)
+![Transaction anomaly decision card](docs/screenshots/anomaly-decision-card.png)
 
 ### Local LLM Assistant View
 
@@ -38,9 +39,6 @@ This project uses 100% synthetic data. It does not contain real customer data, b
 
 ![Assistant evidence view](docs/screenshots/assistant-ollama-evidence.png)
 
-### Transaction Anomaly Decision Card
-
-![Transaction anomaly decision card](docs/screenshots/anomaly-decision-card.png)
 
 ## Business Problem
 
