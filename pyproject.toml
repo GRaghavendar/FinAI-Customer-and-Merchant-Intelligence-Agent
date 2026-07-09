@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finai-customer-merchant-intelligence-agent"
+version = "0.1.0"
+description = "Synthetic FinAI customer and merchant intelligence platform with ML, RAG, API, dashboard, and GCP-ready architecture."
+requires-python = ">=3.11"
+readme = "README.md"
+authors = [{ name = "Raghavendar Gorintla" }]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "app"]
+testpaths = ["tests"]
+addopts = "-q"

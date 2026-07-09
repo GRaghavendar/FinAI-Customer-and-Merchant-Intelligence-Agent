@@ -1,0 +1,31 @@
+Portfolio Review License
+
+Copyright (c) 2026 Raghavendar Gorintla. All rights reserved.
+
+This repository is published publicly for portfolio review, interview
+discussion, and technical evaluation only.
+
+You may:
+
+- View the source code, documentation, and screenshots.
+- Clone or fork the repository through GitHub for personal evaluation.
+- Run the project locally to review its functionality.
+
+You may not, without prior written permission from the copyright holder:
+
+- Copy, redistribute, republish, sublicense, sell, or commercially use this
+  project or substantial portions of it.
+- Present this project, repository, screenshots, documentation, architecture,
+  data-generation logic, dashboard, API, or code as your own work.
+- Remove or alter copyright, attribution, license, or author notices.
+- Use this project as the basis for another public portfolio repository,
+  client deliverable, course submission, or commercial product.
+
+All synthetic data, generated examples, screenshots, and documentation are
+included only to demonstrate the project design and functionality.
+
+THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. THE COPYRIGHT HOLDER IS NOT
+LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM USE OF THIS
+PROJECT.

@@ -1,0 +1,110 @@
+{
+  "merchant_risk_scoring": {
+    "roc_auc": 0.9998195597257308,
+    "precision": 0.9714285714285714,
+    "recall": 1.0,
+    "f1": 0.9855072463768115,
+    "confusion_matrix": {
+      "tp": 34,
+      "tn": 162,
+      "fp": 1,
+      "fn": 0
+    },
+    "threshold": 0.46,
+    "feature_importance": {
+      "transaction_count": 0.0155,
+      "total_amount": 0.0156,
+      "avg_amount": 0.0139,
+      "max_amount": 0.0185,
+      "dispute_rate": 0.0505,
+      "chargeback_rate": 0.0213,
+      "fraud_signal_rate": 0.1753,
+      "unusual_amount_rate": 0.0156,
+      "cross_border_rate": 0.0968,
+      "volume_change_rate": 0.0155,
+      "support_case_count": 0.1479,
+      "high_priority_cases": 0.3792,
+      "unresolved_cases": 0.0345
+    },
+    "model_type": "RandomForestClassifier"
+  },
+  "campaign_propensity": {
+    "roc_auc": 0.5383481376771704,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "confusion_matrix": {
+      "tp": 0,
+      "tn": 3891,
+      "fp": 3,
+      "fn": 1114
+    },
+    "threshold": 0.5,
+    "model_type": "GradientBoostingClassifier",
+    "baseline_conversion_rate": 0.21753701480592236
+  },
+  "transaction_anomaly_detection": {
+    "model_type": "IsolationForest_when_sklearn_available_else_statistical_threshold",
+    "threshold": 0.193,
+    "anomaly_rate": 0.040086666666666666,
+    "anomaly_count": 6013,
+    "top_drivers": {
+      "amount_zscore_by_category": 2.234616996507567,
+      "fraud_signal_rate": 0.17046399467819723,
+      "cross_border_rate": 0.08880758356893398
+    }
+  },
+  "customer_segmentation": {
+    "model_type": "KMeans",
+    "cluster_count": 5,
+    "largest_cluster_size": 2773,
+    "summary": [
+      {
+        "customer_cluster": 0,
+        "customer_cluster_name": "Digital Growth",
+        "customer_count": 2223,
+        "avg_engagement": 61.3159,
+        "avg_loyalty": 58.5204,
+        "avg_spend": 1204.159,
+        "conversion_rate": 0.1155
+      },
+      {
+        "customer_cluster": 1,
+        "customer_cluster_name": "Loyal Core",
+        "customer_count": 1525,
+        "avg_engagement": 65.0883,
+        "avg_loyalty": 67.5737,
+        "avg_spend": 938.3652,
+        "conversion_rate": 0.7101
+      },
+      {
+        "customer_cluster": 2,
+        "customer_cluster_name": "High Value",
+        "customer_count": 2773,
+        "avg_engagement": 42.1484,
+        "avg_loyalty": 51.4862,
+        "avg_spend": 773.6707,
+        "conversion_rate": 0.085
+      },
+      {
+        "customer_cluster": 3,
+        "customer_cluster_name": "At-Risk Low Engagement",
+        "customer_count": 1136,
+        "avg_engagement": 55.6872,
+        "avg_loyalty": 60.5309,
+        "avg_spend": 1743.1276,
+        "conversion_rate": 0.1607
+      },
+      {
+        "customer_cluster": 4,
+        "customer_cluster_name": "Campaign Responsive",
+        "customer_count": 2343,
+        "avg_engagement": 69.2122,
+        "avg_loyalty": 66.5633,
+        "avg_spend": 674.2728,
+        "conversion_rate": 0.1069
+      }
+    ]
+  },
+  "synthetic_data_only": true
+}
