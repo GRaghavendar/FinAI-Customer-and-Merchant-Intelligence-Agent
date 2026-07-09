@@ -40,6 +40,22 @@ This project uses 100% synthetic data. It does not contain real customer data, b
 ![Assistant evidence view](docs/screenshots/assistant-ollama-evidence.png)
 
 
+### FastAPI Swagger Overview
+
+![FastAPI Swagger overview](docs/screenshots/api-swagger-overview.png)
+
+### FastAPI Schema View
+
+![FastAPI schema view](docs/screenshots/api-swagger-schemas.png)
+
+### Merchant Risk API Request
+
+![Merchant risk API request](docs/screenshots/api-merchant-risk-execute.png)
+
+### Merchant Risk API Response
+
+![Merchant risk API response](docs/screenshots/api-merchant-risk-response.png)
+
 ## Business Problem
 
 Financial operations, fraud, risk, and growth teams need more than static dashboards. They need a workflow that connects merchant risk signals, customer engagement, campaign outcomes, transaction anomalies, model explanations, and policy guidance before recommending an action.
