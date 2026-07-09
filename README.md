@@ -252,7 +252,7 @@ Generated folders such as `data/`, `models/`, `reports/`, and `vector_store/` ar
 Open PowerShell or Terminal in the project folder:
 
 ```powershell
-cd finai-customer-merchant-intelligence-agent-github-ready
+cd FinAI-Customer-and-Merchant-Intelligence-Agent
 ```
 
 Create and activate a virtual environment:
